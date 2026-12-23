@@ -1,4 +1,4 @@
-"""Customer Churn & Cohort Retention Analysis - Streamlit dashboard.   Run:  streamlit run app.py"""
+"""Customer Churn & Cohort Retention Analysis - Streamlit dashboard.  Run:  streamlit run app.py"""
 from __future__ import annotations
 import datetime as dt
 import inspect
